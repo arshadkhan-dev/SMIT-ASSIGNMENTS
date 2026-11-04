@@ -1,0 +1,16 @@
+.highlight {
+  background-color: darkblue;
+  color: white;
+  padding: 1rem;
+}
+
+.active-btn {
+  background-color: green;
+  color: white;
+  border: 2px solid darkgreen;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
