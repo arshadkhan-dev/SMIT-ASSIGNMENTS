@@ -1,0 +1,10 @@
+.deleteBtn {
+  color: red;
+  margin: 0.5rem 1rem 0.5rem 1rem;
+}
+
+.completed {
+  color: green;
+  text-decoration: line-through;
+  opacity: 0.6;
+}
