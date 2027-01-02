@@ -1,12 +1,13 @@
+import boxing from "../assets/boxing.jpg";
+import tea from "../assets/green-tea.jpg";
+import polifting from "../assets/polifting.jpg";
+import recipe from "../assets/recipe1.webp";
+
 const Card = () => {
   return (
     <div className="card-container">
       <div className="card">
-        <img
-          src="./src/assets/boxing.jpg"
-          alt="Boxing Image"
-          className="card-image"
-        />
+        <img src={boxing} alt="Boxing Image" className="card-image" />
         <h2 className="card-title">Boxing Training</h2>
         <p className="card-description">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid,
@@ -16,11 +17,7 @@ const Card = () => {
       </div>
 
       <div className="card">
-        <img
-          src="./src/assets/polifting.jpg"
-          alt="Boxing Image"
-          className="card-image"
-        />
+        <img src={polifting} alt="Polifting Image" className="card-image" />
         <h2 className="card-title">Polifting</h2>
         <p className="card-description">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid,
@@ -30,11 +27,7 @@ const Card = () => {
       </div>
 
       <div className="card">
-        <img
-          src="./src/assets/green-tea.jpg"
-          alt="Boxing Image"
-          className="card-image"
-        />
+        <img src={tea} alt="Green Tea Image" className="card-image" />
         <h2 className="card-title">Green Tea</h2>
         <p className="card-description">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid,
@@ -44,11 +37,7 @@ const Card = () => {
       </div>
 
       <div className="card">
-        <img
-          src="./src/assets/recipe1.webp"
-          alt="Boxing Image"
-          className="card-image"
-        />
+        <img src={recipe} alt="Recipe Image" className="card-image" />
         <h2 className="card-title">Boxing Training</h2>
         <p className="card-description">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquid,
